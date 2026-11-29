@@ -8,9 +8,9 @@ I am looking for a **summer 2027 internship** in software engineering, AI/ML, da
 
 | Project | My technical contribution |
 | --- | --- |
-| [FX Risk and Regression Analysis](https://github.com/ArthurTardieu?tab=repositories&q=fx-risk-regression-analysis) | Built a Python pipeline for USD/JPY risk metrics, OLS regression, residual diagnostics and automated Excel and HTML reports. |
-| [UFC Fighter Attributes and Win Rates](https://github.com/ArthurTardieu?tab=repositories&q=ufc-statistical-analysis-r) | Implemented the original statistical analysis in R, from data preparation and visualisation to confidence intervals, hypothesis tests and reporting. |
-| [Automated Fund Factsheet](https://github.com/ArthurTardieu?tab=repositories&q=automated-fund-factsheet) | Built the Excel/VBA and Access/SQL workflow for NAV and benchmark calculations, Word and PDF reporting, and audit logging. |
+| [FX Risk and Regression Analysis](https://github.com/ArthurTardieu/fx-risk-regression-analysis) | Built a Python pipeline for USD/JPY risk metrics, OLS regression, residual diagnostics and automated Excel and HTML reports. |
+| [UFC Fighter Attributes and Win Rates](https://github.com/ArthurTardieu/ufc-statistical-analysis-r) | Implemented the original statistical analysis in R, from data preparation and visualisation to confidence intervals, hypothesis tests and reporting. |
+| [Automated Fund Factsheet](https://github.com/ArthurTardieu/automated-fund-factsheet) | Built the Excel/VBA and Access/SQL workflow for NAV and benchmark calculations, Word and PDF reporting, and audit logging. |
 
 I was responsible for the technical implementation of all three academic projects. Each portfolio repository documents its submission credits and the changes made for a reproducible demonstration.
 
