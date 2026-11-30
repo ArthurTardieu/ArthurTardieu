@@ -27,5 +27,5 @@ I have worked with three professional clients as a freelance software developer.
 ## Education
 
 - **Master’s in Artificial Intelligence, Data & Applications (AIDA)** · Université Paris Dauphine – PSL
-- **Bachelor’s in Economics & Financial Engineering (EIF)** · Dauphine London
+- **Bachelor’s in Economics & Financial Engineering (EIF)** · Université Paris Dauphine – PSL
 - **Classe préparatoire ECG** · two years of intensive study with advanced mathematics
